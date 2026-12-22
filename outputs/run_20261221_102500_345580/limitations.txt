@@ -1,0 +1,1 @@
+Historical model selection on previously explored ULB data. Fixed configuration CV uses inner OOF thresholds; staged procedure separately tunes in inner CV. No independent external validation. FN:FP cost assumption 10:1. No algorithmic novelty claim. XGB version and fold-specific weights may differ from historical runs.
