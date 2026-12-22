@@ -5,7 +5,7 @@ Final Project Mata Kuliah **Machine Learning** — Program Studi Informatika, Un
 Proyek ini mengimplementasikan dan mengevaluasi metode **DT-FS-QGNB** (*Decision Tree-guided Feature Selection with Regularized Quantile Gaussian Naive Bayes*, kode model `M20`) untuk mendeteksi transaksi penipuan kartu kredit pada dataset dengan ketidakseimbangan kelas ekstrem tanpa melakukan oversampling/undersampling (`SMOTE` maupun `class_weight`), serta membandingkannya terhadap beberapa baseline dan benchmark `XGBoost`.
 
 > **Artikel Ilmiah:** *Optimasi Gaussian Naive Bayes Menggunakan Seleksi Fitur Decision Tree dan Transformasi Kuantil untuk Deteksi Penipuan Kartu Kredit pada Data Tidak Seimbang* (disubmit ke **JISKA — Jurnal Informatika Sunan Kalijaga**).  
-> Dokumen artikel tersedia di [`docs/laporan-refleksi/Jurnal Machine Learning Kelompok 5.pdf`](docs/laporan-refleksi/Jurnal%20Machine%20Learning%20Kelompok%205.pdf).
+> Dokumen artikel tersedia di [`docs/jurnal/Jurnal Machine Learning Kelompok 5.pdf`](docs/jurnal/Jurnal%20Machine%20Learning%20Kelompok%205.pdf).
 
 ---
 
@@ -119,9 +119,10 @@ FP_Machine-Learning/
 │       ├── summary.py                   # Ringkasan tabel CSV & metadata laporan
 │       └── visualization.py             # Generasi grafik PNG/PDF (main report & appendix)
 ├── docs/
-│   └── laporan-refleksi/
-│       ├── Jurnal Machine Learning Kelompok 5.pdf   # Artikel ilmiah proyek (JISKA)
-│       └── refrence/                                # 5 paper referensi utama ([1]–[5])
+│   ├── jurnal/
+│   │   ├── Jurnal Machine Learning Kelompok 5.pdf   # Artikel ilmiah proyek (JISKA)
+│   │   └── refrence/                                # 5 paper referensi utama ([1]–[5])
+│   └── laporan-refleksi/                            # Laporan refleksi anggota kelompok
 └── outputs/                             # Hasil run eksperimen & laporan (tabel, grafik, model, arsip raw)
 ```
 
